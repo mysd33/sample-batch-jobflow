@@ -22,10 +22,9 @@ import tools.jackson.databind.ObjectMapper;
 ///
 /// コマンドライン実行例
 ///
-/// ``````
-///
+/// ```
 /// java -jar app.jar --spring.profiles.active=production,log_default --spring.batch.job.name=job923 inputData="[{\"result\":\"result_job922_0\"},{\"result\":\"result_job922_1\"}]"
-/// ``````
+/// ```
 @StepScope
 @Component
 @Slf4j

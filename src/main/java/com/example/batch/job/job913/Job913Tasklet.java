@@ -3,7 +3,6 @@ package com.example.batch.job.job913;
 import com.example.fw.batch.jobflow.sfn.SfnTaskResultSender;
 import com.example.fw.common.logging.ApplicationLogger;
 import com.example.fw.common.logging.LoggerFactory;
-
 import java.util.List;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -22,10 +21,9 @@ import tools.jackson.databind.ObjectMapper;
 ///
 /// コマンドライン実行例
 ///
-/// ``````
-///
+/// ```
 /// java -jar app.jar --spring.profiles.active=production,log_default --spring.batch.job.name=job913 inputData="[{\"result\":\"result_job911\"},{\"result\":\"result_job912\"}]"
-/// ``````
+/// ```
 @StepScope
 @Component
 @Slf4j

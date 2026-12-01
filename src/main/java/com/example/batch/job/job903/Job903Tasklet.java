@@ -16,14 +16,13 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import tools.jackson.databind.ObjectMapper;
 
-/// Job903のTasklet<br>
+/// Job903のTasklet
 ///
 /// コマンドライン実行例
 ///
-/// ``````
-///
+/// ```
 /// java -jar app.jar --spring.profiles.active=production,log_default --spring.batch.job.name=job903 inputData="{\"result\":\"result_job902\"}"
-/// ``````
+/// ```
 @StepScope
 @Component
 @Slf4j
