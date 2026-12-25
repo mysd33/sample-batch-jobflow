@@ -1,0 +1,22 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SampleBatchJobflowApplication(job911) " type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+    <module name="sample-batch-jobflow" />
+    <option name="PROGRAM_PARAMETERS" value="--spring.batch.job.name=job911 inputData=input911" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.batch.SampleBatchJobflowApplication" />
+    <extension name="coverage">
+      <pattern>
+        <option name="PATTERN" value="com.example.batch.*" />
+        <option name="ENABLED" value="true" />
+      </pattern>
+    </extension>
+    <extension name="software.aws.toolkits.jetbrains.core.execution.JavaAwsConnectionExtension">
+      <option name="credential" />
+      <option name="region" />
+      <option name="useCurrentConnection" value="false" />
+    </extension>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
